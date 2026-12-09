@@ -50,7 +50,7 @@ jobs:
           # Allow-list: add new top-level entries here.
           # -P: copy a symlink as a link (never its target); the guard then rejects it.
           cp -P -- index.html 404.html CNAME .nojekyll robots.txt sitemap.xml landing-sitemap.xml index.xml index.json _site/
-          rsync -a --exclude '*.md_tbd' -- about assets categories contact css datenschutz de en impressum js landing posts tags ueber-mich _site/
+          rsync -a --exclude '*.md_tbd' -- about assets categories contact css datenschutz de en images impressum js landing posts tags ueber-mich _site/
 
       - name: Guard staged site
         shell: bash

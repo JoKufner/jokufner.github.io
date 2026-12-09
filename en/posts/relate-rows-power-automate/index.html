@@ -381,9 +381,9 @@
     <meta property="article:tag" content="Relate Rows">
     <meta property="article:tag" content="Low-Code">
     <meta property="article:tag" content="Tutorial">
-    <meta property="og:image" content="https://jonaskufner.com/en/posts/relate-rows-power-automate/images/relate-rows-cover.webp">
+    <meta property="og:image" content="https://jonaskufner.com/images/relate-rows-cover.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://jonaskufner.com/en/posts/relate-rows-power-automate/images/relate-rows-cover.webp">
+<meta name="twitter:image" content="https://jonaskufner.com/images/relate-rows-cover.webp">
 <meta name="twitter:title" content="Relate Rows in Power Automate – Easily Link Dataverse Rows">
 <meta name="twitter:description" content="Learn how to correctly link Dataverse rows using the Power Automate &#39;Relate rows&#39; action – explained step by step with an example of songs and albums.">
 
@@ -415,7 +415,7 @@
   "articleBody": "The Example I want to demonstrate how Relate Rows works with a small example:\nThere are two tables: Albums and Songs, where Songs has a lookup to the Albums table.\nThe relationship between Album and Song\nThe Flow The flow linking Album and Song\nIn the flow, the album and then the song are first loaded using their respective IDs.\nAfter that, the link is created using the Relate rows action.\nAction: Relate Rows The Relate Rows action has three parameters:\nTable name: Select the independent entity here — in our example, Album. Row ID: Here, choose the ID of the row from the first table. The ID (or unique identifier) is usually named after the table. For example: Album (unique identifier). In the background, it’s exactly the Row ID shown above (“c44db2ac…b1b1”). Relationship: Choose the relationship that was automatically created when the lookup column was added. Example: Songs - jk_songs_Album_jk_album (“jk” refers to the publisher in my development environment). Relate with: Enter the OData Id (not the Id) of the dependent entity (in this example: Songs). With this approach, the linking works reliably. Important points to remember:\nAlways select the independent entity first (for a 1:n relationship, that’s the “1”). For Row ID, use the unique identifier of the independent entity. For Relate with, use the OData Id, not the unique identifier. ",
   "wordCount" : "223",
   "inLanguage": "en",
-  "image":"https://jonaskufner.com/en/posts/relate-rows-power-automate/images/relate-rows-cover.webp","datePublished": "2025-10-29T10:00:00+01:00",
+  "image":"https://jonaskufner.com/images/relate-rows-cover.webp","datePublished": "2025-10-29T10:00:00+01:00",
   "dateModified": "2025-10-29T10:00:00+01:00",
   "author":{
     "@type": "Person",

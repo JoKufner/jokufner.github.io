@@ -381,9 +381,9 @@
     <meta property="article:tag" content="Relate Rows">
     <meta property="article:tag" content="Low-Code">
     <meta property="article:tag" content="Tutorial">
-    <meta property="og:image" content="https://jonaskufner.com/de/posts/relate-rows-power-automate/images/relate-rows-cover.webp">
+    <meta property="og:image" content="https://jonaskufner.com/images/relate-rows-cover.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://jonaskufner.com/de/posts/relate-rows-power-automate/images/relate-rows-cover.webp">
+<meta name="twitter:image" content="https://jonaskufner.com/images/relate-rows-cover.webp">
 <meta name="twitter:title" content="Relate Rows in Power Automate – Dataverse-Zeilen einfach verknüpfen">
 <meta name="twitter:description" content="Lerne, wie du mit der Power Automate-Aktion &#39;Relate rows&#39; Dataverse-Zeilen korrekt verknüpfst – Schritt-für-Schritt erklärt am Beispiel von Songs und Alben.">
 
@@ -421,7 +421,7 @@
   "articleBody": "Das Beispiel Die gewöhnungsbedürftige plurale Schreibweise “Albums” ist dem englischen Plural von Album geschuldet. Ich bitte dies zu entschuldigen. Gemeint sind natürlich Alben.\nIch möchte die Funktion von Relate Rows an einem kleinen Beispiel aufzeigen:\nEs gibt zwei Tabellen Alben (bzw. “Albums” Vgl. Hinweis oben) und “Songs”, wobei Songs einen Lookup auf die Tabelle Albums hat:\nDie Relation zwischen Album und Song\nDer Flow Der Flow zum Verknüpfen von Album und Song\nIm Flow werden erst das Album und dann der Song mit Hilfe der entsprechenden ID geladen.\nIm Anschluss wird die Verknüpfung mit der Aktion “Relate rows” erstellt.\nAktion Relate Rows Relate Rows hat 3 Parameter:\nTable name: Wähle hier die unabhängige Entität aus. Also in unserem Beispiel Album. Row-ID: Hier ist die ID der Zeile der ersten Tabelle zu wählen. Die ID (oder eindeutiger Bezeichner) ist i.d.R. wie die Tabelle benannt. Um das am Beispiel fest zu machen: Album (eingdeutiger Bezeichner). Im Hintergrund ist das exakt die Row-ID wie oben zu sehen (“c44db2ac…b1b1”) Relationship: Wähle hier die angelegte Relationship, welche mit der Anlage der Lookup-Spalte automatisch erstellt wurde. Beispiel: Songs - jk_songs_Album_jk_album (“jk” bezieht sich auf den Publisher in meiner Entwicklungsumgebung) Relate with: Hier ist die OData Id (nicht die Id) der abhängigen Entität (Beispiel: Songs) zu wählen. Mit diesem Vorgehen klappt die Verknüpfung zuverlässig. Wichtig ist:\nWähle als erstes die Unabhängige Entität (Bei 1:n-Relation die 1) Wähle als RowID den eindeutigen Bezeichner der unabgängigen Entität Wähle bei Relate with nicht den eindeutigen Bezeichner, sondern die OData Id ",
   "wordCount" : "250",
   "inLanguage": "de",
-  "image":"https://jonaskufner.com/de/posts/relate-rows-power-automate/images/relate-rows-cover.webp","datePublished": "2025-10-29T10:00:00+01:00",
+  "image":"https://jonaskufner.com/images/relate-rows-cover.webp","datePublished": "2025-10-29T10:00:00+01:00",
   "dateModified": "2025-10-29T10:00:00+01:00",
   "author":{
     "@type": "Person",

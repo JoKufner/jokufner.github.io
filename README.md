@@ -56,7 +56,7 @@ Exit codes: 0 pass, 1 fail, 2 usage error.
   - **Files:** `index.html`, `404.html`, `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml`,
     `landing-sitemap.xml`, `index.xml`, `index.json`.
   - **Folders:** `about/`, `assets/`, `categories/`, `contact/`, `css/`, `datenschutz/`, `de/`,
-    `en/`, `impressum/`, `js/`, `landing/`, `posts/`, `tags/`, `ueber-mich/`, with `*.md_tbd`
+    `en/`, `images/`, `impressum/`, `js/`, `landing/`, `posts/`, `tags/`, `ueber-mich/`, with `*.md_tbd`
     excluded.
   - **Never published:** `README.md`, `CHANGELOG.md`, `SECURITY.md`, `scripts/`, `.github/`,
     `.git/`, `index copy.html`, `*.md_tbd`.

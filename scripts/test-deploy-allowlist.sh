@@ -53,7 +53,7 @@ trap 'rm -rf -- "$work"' EXIT
 
 ALLOW_FILES=(index.html 404.html CNAME .nojekyll robots.txt sitemap.xml landing-sitemap.xml
   index.xml index.json)
-ALLOW_DIRS=(about assets categories contact css datenschutz de en impressum js landing posts
+ALLOW_DIRS=(about assets categories contact css datenschutz de en images impressum js landing posts
   tags ueber-mich)
 EXCLUDES=(.git .github scripts README.md CHANGELOG.md SECURITY.md 'index copy.html')
 GUARD_NAMES=(README.md CHANGELOG.md SECURITY.md scripts .github 'index copy.html' '*.md_tbd')
